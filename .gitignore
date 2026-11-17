@@ -1,0 +1,25 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.out
+a.out
+*.ilk
+*.pdb
+*.dSYM/
+
+# VC6 / IDE
+*.dsp
+*.dsw
+*.ncb
+*.opt
+*.plg
+Debug/
+Release/
+.vscode/
+.idea/
+
+# 编辑器临时文件
+*.tmp
+tempCodeRunnerFile.c
+Untitled-*.c
